@@ -36,7 +36,7 @@ omarchy theme bg next
 
 ## Тема в работе
 
-На обложке — Neovim с подсветкой Aether на фоне Fuji. Ниже — терминал Foot с палитрой темы на фоне Pixel Room. Оба кадра сняты в отдельном сеансе Sway с конфигурациями приложений из Omarchy.
+На обложке — файл `colors.toml` в Neovim с подсветкой Aether на фоне Office. Ниже — терминал Foot с палитрой темы на фоне Pixel Room. Оба кадра сняты в отдельном сеансе Sway с конфигурациями приложений из Omarchy.
 
 ![Палитра ThinkPad в Foot на фоне Pixel Room](docs/terminal.jpg)
 

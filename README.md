@@ -36,7 +36,7 @@ omarchy theme bg next
 
 ## In use
 
-The cover shows Neovim with Aether highlighting on Fuji. Below, Foot displays the theme palette on Pixel Room. Both screenshots use Omarchy-generated app configs in an isolated Sway session.
+The cover shows Neovim editing `colors.toml` with Aether highlighting on the Office wallpaper. Below, Foot displays the theme palette on Pixel Room. Both screenshots use Omarchy-generated app configs in an isolated Sway session.
 
 ![ThinkPad palette in Foot on Pixel Room](docs/terminal.jpg)
 
