@@ -1,0 +1,53 @@
+# ThinkPad Light · Omarchy
+
+[English](README.md) · [Dark](https://github.com/kapatych-be/omarchy-thinkpad-theme) · [Extras](https://github.com/kapatych-be/omarchy-thinkpad-extras) · [Галерея обоев](docs/wallpapers.jpg)
+
+Тёплый бумажный фон, графитовый текст и красный акцент TrackPoint. Все 14 иллюстраций имеют парную версию с тем же именем в соседней теме.
+
+![ThinkPad Light · Omarchy](preview.png)
+
+## Установка
+
+Проверено на Omarchy 4.6.1 и ThinkPad T14 Gen 1. Тема работает без специальных виджетов и не требует ноутбука ThinkPad.
+
+> Сначала сохраните свои изменения. Установщик Omarchy заменяет существующий каталог `~/.config/omarchy/themes/thinkpad-light/`.
+
+```bash
+omarchy theme install https://github.com/kapatych-be/omarchy-thinkpad-light-theme.git
+```
+
+Вернуться к этой теме и сменить обои
+
+```bash
+omarchy theme set thinkpad-light
+omarchy theme bg next
+```
+
+## Что меняется
+
+- [colors.toml](colors.toml) — Палитра для терминалов, Neovim, btop и VS Code. Конфигурации генерирует Omarchy.
+- [shell.toml](shell.toml) — Графитовое выделение, красные метки меню и уведомлений, тонкая линия под паролем.
+- [backgrounds/](backgrounds/) — 14 иллюстраций, созданных с помощью ИИ и увеличенных с 1672 × 941 до 1920 × 1080.
+- Превью выше отрисовано штатным инструментом Omarchy. Монитор, расширенная блокировка, курсоры и виджеты устанавливаются отдельно. [Extras](https://github.com/kapatych-be/omarchy-thinkpad-extras)
+
+| Фон | Текст | Акцент | Выделение | Приглушённый |
+| --- | --- | --- | --- | --- |
+| `#f4f4f2` | `#181a1f` | `#c62828` | `#bcc3cd` | `#626a76` |
+
+## Иллюстрации
+
+![ThinkPad Light — Coffee, Pixel Room, Fuji](docs/highlights.jpg)
+
+[Все 14 фонов с именами файлов](docs/wallpapers.jpg)
+
+## Удаление
+
+Сначала выберите другую установленную тему, затем выполните
+
+```bash
+omarchy theme remove thinkpad-light
+```
+
+Независимая тема сообщества. Проект не связан с Lenovo или IBM. Технические рисунки декоративные. [MIT](LICENSE) · [Omarchy](https://github.com/omacom/omarchy) · [Changelog](CHANGELOG.md)
+
+Проверка · `python3 check.py` и `omarchy agent look theme "$PWD"`

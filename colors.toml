@@ -1,0 +1,37 @@
+mode = "light"
+
+accent = "#c62828"
+selection = "#bcc3cd"
+muted = "#626a76"
+
+background = "#f4f4f2"
+dark_background = "#e9e9e6"
+darker_background = "#dcdcd8"
+lighter_background = "#fafaf8"
+
+foreground = "#181a1f"
+dark_foreground = "#68707c"
+light_foreground = "#3f454f"
+bright_foreground = "#0f1114"
+
+red = "#c62828"
+yellow = "#795900"
+orange = "#a44914"
+green = "#216940"
+cyan = "#14656e"
+blue = "#2563a6"
+magenta = "#7a4ca0"
+brown = "#70422b"
+
+bright_red = "#ca3333"
+bright_green = "#277a49"
+bright_yellow = "#866400"
+bright_blue = "#2969ac"
+bright_magenta = "#8451ab"
+bright_cyan = "#14747d"
+
+# Papercraft icons: graphite surfaces and red details.
+icon_main = "#373c43"
+icon_main_end = "#626971"
+icon_mark = "#c62828"
+icon_orange = "#99312d"
