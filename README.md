@@ -28,11 +28,21 @@ omarchy theme bg next
 - [colors.toml](colors.toml) — Omarchy generates terminal, Neovim, btop and VS Code colors from this palette.
 - [shell.toml](shell.toml) — graphite selection, thin red menu markers, notification accents and a minimal password underline.
 - [backgrounds/](backgrounds/) — 14 PNG files at 1920 × 1080, upscaled from 1672 × 941 AI-generated illustrations.
-- The preview above was rendered with the Omarchy theme tool. The dashboard, custom lock screen, cursors and panel widgets are optional and installed separately. [Extras](https://github.com/kapatych-be/omarchy-thinkpad-extras)
+- The dashboard, custom lock screen, cursors and panel widgets are optional and installed separately. [Extras](https://github.com/kapatych-be/omarchy-thinkpad-extras)
 
 | Background | Text | Accent | Selection | Muted |
 | --- | --- | --- | --- | --- |
 | `#f4f4f2` | `#181a1f` | `#c62828` | `#bcc3cd` | `#626a76` |
+
+## In use
+
+The cover shows Neovim with Aether highlighting on Fuji. Below, Foot displays the theme palette on Pixel Room. Both screenshots use Omarchy-generated app configs in an isolated Sway session.
+
+![ThinkPad palette in Foot on Pixel Room](docs/terminal.jpg)
+
+**Lock screen on Coffee** · This clock layout requires [ThinkPad Extras](https://github.com/kapatych-be/omarchy-thinkpad-extras).
+
+![Quickshell lock preview on Coffee](docs/lock.jpg)
 
 ## Illustrations
 

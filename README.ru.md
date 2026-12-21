@@ -28,11 +28,21 @@ omarchy theme bg next
 - [colors.toml](colors.toml) — Палитра для терминалов, Neovim, btop и VS Code. Конфигурации генерирует Omarchy.
 - [shell.toml](shell.toml) — Графитовое выделение, красные метки меню и уведомлений, тонкая линия под паролем.
 - [backgrounds/](backgrounds/) — 14 иллюстраций, созданных с помощью ИИ и увеличенных с 1672 × 941 до 1920 × 1080.
-- Превью выше отрисовано штатным инструментом Omarchy. Монитор, расширенная блокировка, курсоры и виджеты устанавливаются отдельно. [Extras](https://github.com/kapatych-be/omarchy-thinkpad-extras)
+- Монитор, расширенная блокировка, курсоры и виджеты устанавливаются отдельно. [Extras](https://github.com/kapatych-be/omarchy-thinkpad-extras)
 
 | Фон | Текст | Акцент | Выделение | Приглушённый |
 | --- | --- | --- | --- | --- |
 | `#f4f4f2` | `#181a1f` | `#c62828` | `#bcc3cd` | `#626a76` |
+
+## Тема в работе
+
+На обложке — Neovim с подсветкой Aether на фоне Fuji. Ниже — терминал Foot с палитрой темы на фоне Pixel Room. Оба кадра сняты в отдельном сеансе Sway с конфигурациями приложений из Omarchy.
+
+![Палитра ThinkPad в Foot на фоне Pixel Room](docs/terminal.jpg)
+
+**Экран блокировки с обоями Coffee** · Для такого размещения часов нужен [ThinkPad Extras](https://github.com/kapatych-be/omarchy-thinkpad-extras).
+
+![Предпросмотр блокировки Quickshell на фоне Coffee](docs/lock.jpg)
 
 ## Иллюстрации
 
